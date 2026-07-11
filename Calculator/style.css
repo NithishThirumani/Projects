@@ -1,0 +1,126 @@
+/* body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: arial, sans-serif;
+}
+#cal{
+    border-radius: 20px;
+    max-width: 500px;
+    overflow: hidden;
+    border: 2px solid black;
+}
+#display{
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+}
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    padding: 20px;
+}
+button{ */
+    /* width: 100px;
+    height: 100px; */
+    /* border: none;
+    border-radius: 50px;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: hsl(0, 0%, 40%);
+}
+button:active{
+    background-color: hsl(0, 0%, 45%);
+}
+.btn{
+    background-color: hsl(39, 100%, 50%);
+}
+.btn:hover{
+    background-color: hsl(35, 100%, 65%);
+}
+.btn:active{
+    background-color: hsl(35, 100%, 75%)
+} */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+#cal{
+    width: 500px;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 20px;
+}
+#display{
+    width: 100%;
+    height: 100px;
+    margin-bottom: 20px;
+    padding: 15px;
+
+    border: 2px solid black;
+    border-radius: 10px;
+    outline: none;
+
+    font-size: 3rem;
+    text-align: right;
+}
+
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+button{
+    height: 80px;
+    width: 100%;
+
+    border: none;
+    border-radius: 40px;
+
+    font-size: 2rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background-color: rgb(225, 225, 225);
+}
+
+button:hover{
+    background-color: rgb(205, 205, 205);
+}
+
+button:active{
+    background-color: rgb(185, 185, 185);
+}
+
+.btn{
+    background-color: orange;
+}
+
+.btn:hover{
+    background-color: rgb(255, 185, 55);
+}
+
+.btn:active{
+    background-color: rgb(255, 205, 110);
+}
+.zero{
+    grid-column: 2 / 3;
+}
